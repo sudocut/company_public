@@ -4,6 +4,11 @@ This repository holds the SudoCut facts that are public, and it is where they ar
 authored. It is not a website and not a mirror: when the brand kit, the mission, or
 the founder roster is quoted anywhere, this is the copy that is correct.
 
+## What SudoCut is
+
+SudoCut is a media research lab that uses AI. Its work runs on three tracks: AI
+editing, overlay motion graphics, and video generation.
+
 ## What is here
 
 | Path | Contents |

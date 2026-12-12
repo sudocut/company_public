@@ -73,7 +73,10 @@ Notes on Korean register:
 | Rank | Line | Use |
 |---|---|---|
 | **Primary** | `sudo rm the boring parts.` | The positioning line. From soul.md. |
-| Secondary | **We take the busywork. / You keep the creating.** | English marketing subhead. Adopted 2026-08-21, superseding "Less footage. More story." |
+| Public line | **We research how AI makes media.** | How the company is described to people. Adopted 2026-12-12 with the mission; replaces "We take the busywork. / You keep the creating." |
+
+The primary line dates from the hosted editing product. It has not been revisited since
+SudoCut became a research lab, so check before putting it on anything new.
 
 > **Open question.** soul.md logs an unresolved brand-tone question: does the
 > `sudo rm` developer pun go on the front, or stay an inside easter egg? If the

@@ -1,33 +1,38 @@
 # Mission
 
-> Help creators concentrate on creative work by using AI to remove repetitive work.
+> Find out what AI can take over in making video, so people can spend their time on the ideas.
 
-This is the canonical company mission. Preserve the sentence exactly when quoting it.
+This is the canonical company mission, adopted 2026-12-12. Preserve the sentence exactly
+when quoting it.
 
 It states two commitments:
 
-- creators should be able to concentrate on creative work; and
-- SudoCut should use AI to remove repetitive work.
+- SudoCut finds out what AI can take over in making video; and
+- the purpose of that is for people to spend their time on the ideas.
 
-It does not, by itself, establish a product feature, a performance promise, a pricing
-policy, or a claim that creative judgment should be automated.
+It does not, by itself, establish a published finding, a product feature, a performance
+promise, a pricing policy, or a claim that the ideas themselves should be automated.
 
 ## How we say it out loud
 
-> **We take the busywork.**
-> **You keep the creating.**
+> **We research how AI makes media.**
 
-Adopted 2026-08-21. It is the mission split in half in the order a person would say it —
-the first sentence is *using AI to remove repetitive work*, the second is *creators should
-be able to concentrate on creative work*.
+Adopted 2026-12-12 with the mission. It does not replace the mission. Quote the mission
+exactly when quoting the mission, and use this line when speaking to people.
 
-**It restates the mission; it does not replace it.** Quote the mission exactly when
-quoting the mission, and use this line when speaking to people.
+Only English wording has been adopted. Where Korean is used, the two English sentences
+are shown unchanged.
 
-*Busywork* is deliberate: it names the category rather than one instance, so dubbing,
-translation, and whatever follows are already inside the promise without a rewrite.
+## Earlier wording
 
-It supersedes the earlier secondary line, "Less footage. More story."
+Both sentences replace wording adopted in August 2026, when SudoCut was building a hosted
+video editing product:
 
-The primary positioning line is `sudo rm the boring parts.` — see
-[`brand/voice.md`](brand/voice.md).
+- Mission: "Help creators concentrate on creative work by using AI to remove repetitive
+  work."
+- Line: "We take the busywork. You keep the creating."
+
+Do not use the earlier wording on anything new.
+
+The line `sudo rm the boring parts.` dates from the same period and has not been
+revisited since — see [`brand/voice.md`](brand/voice.md).

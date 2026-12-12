@@ -42,7 +42,7 @@ do not, because they were invented in isolation from the codebase.
 | Shadow | *"no shadows"* | **No _blurred_ shadows** | The hard offset zero-blur shadow *is* the house signature. |
 | Motion | 400ms `cubic-bezier(.85,0,.15,1)` | **120–200ms `ease`** | Shipped timings. 400ms is too slow for UI. |
 | Radius | no rounded corners | **`0px`** | Agreement. Both sources concur. But see **Q-RADIUS**. |
-| Tagline | "Less footage. More story." | **Superseded** | Rejected 2026-08-21 by CDR-0008. The secondary line is now "We take the busywork. / You keep the creating." Primary is soul.md's `sudo rm the boring parts.` |
+| Tagline | "Less footage. More story." | **Superseded** | Rejected 2026-08-21. The public line is now "We research how AI makes media.", adopted 2026-12-12. Primary is soul.md's `sudo rm the boring parts.` |
 
 **Survives from Option H, intact and valuable:** the mark and its geometry, the
 six-lockup system, the four misuse rules, the entire voice section, and the
@@ -321,12 +321,12 @@ This section survives Option H **intact** — it is a direct expression of soul.
 *"Honesty over polish. No hype."* Korean register and examples: [`voice.md`](./voice.md).
 
 Primary line: `sudo rm the boring parts.`
-Secondary English marketing line:
+Public line:
 
-> **We take the busywork.**
-> **You keep the creating.**
+> **We research how AI makes media.**
 
-Adopted 2026-08-21, superseding "Less footage. More story."
+Adopted 2026-12-12 with the mission. It replaces "We take the busywork. / You keep the
+creating." (2026-08-21), which had replaced "Less footage. More story."
 
 ---
 
